@@ -5,7 +5,7 @@ go 1.25.0
 require (
 	github.com/gofiber/fiber/v2 v2.52.16
 	github.com/stretchr/testify v1.12.1
-	github.com/xo/dburl v0.58.0
+	github.com/xo/dburl v0.59.2
 	gorm.io/driver/postgres v1.6.3
 	gorm.io/driver/sqlite v1.6.0
 	gorm.io/gorm v1.31.2
